@@ -1,0 +1,40 @@
+# API keys and secrets — NEVER commit these
+.env
+.env.*
+
+# Local config
+*.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+
+# Filedrop contents (user uploads, not template)
+filedrop/*
+!filedrop/.gitkeep
+
+# Work contents (project-specific, not template)
+work/*
+!work/.gitkeep
+!work/_archive/
+work/_archive/*
+!work/_archive/.gitkeep
+
+# Reports (generated, not template)
+reports/*
+!reports/.gitkeep
+
+# System memory (session-specific, not template)
+system/memory/learnings.md
+system/memory/projects.md
+system/memory/people.md
+!system/memory/README.md
+system/archive/*
+!system/archive/.gitkeep
+
+# Changelog entries (session-specific)
+# Keep the template but ignore real entries
